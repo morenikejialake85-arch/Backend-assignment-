@@ -1,0 +1,37 @@
+SECTION A — INTRO TO BACKEND (Theory)
+
+1. Backend development deals with the server, database, and logic that power an application.
+Frontend is what users see; backend is what works behind the scenes.
+2. Three backend languages: JavaScript (Node.js), Python, PHP.
+3. A server is a computer/system that receives requests and sends back responses.
+It runs the backend code and handles client requests.
+4. An API is a way for two systems to communicate.
+It allows the frontend to talk to the backend.
+5. A database is a place where data is stored and managed.
+It's important because backend apps need to save and retrieve information.
+6. SQL vs NoSQL
+SQL uses structured tables; NoSQL uses flexible formats like documents.
+SQL is good for relationships; NoSQL is good for large, unstructured data.
+7. A backend framework is a tool that makes backend development easier.
+Example: Express.js.
+8. HTTP is the protocol that allows communication over the web.
+It's how browsers and servers exchange data.
+9. Two backend developer responsibilities:
+Handling databases
+Building APIs or server logic
+10. CRUD stands for Create, Read, Update, Delete — the four basic data operations.
+11. Authentication is verifying a user’s identity.
+It is important for security so only the right users access certain data.
+12. GET vs POST
+GET retrieves data
+POST sends data to the server (especially when submitting forms)
+
+SECTION B — JAVASCRIPT VARIABLES & DATATYPES
+1. A variable is a container used to store values.
+2. Three ways to declare variables: var, let, const.
+3. let can be changed; const cannot be reassigned
+4. Seven primitive datatypes: string, number, boolean, null, undefined, symbol, bigint.
+5. The datatype of true is boolean.
+6. A JavaScript array is an object datatype.
+10. null means “empty value intentionally set.”
+undefined means “no value has been assigned yet.”
